@@ -23,7 +23,7 @@ Place the following files in `public/`:
 - `portrait.jpg` — a 720×900 (4:5) portrait photo. The page shows a designed fallback until it is added.
 - `resume.pdf` — current PDF resume. The Resume link points to this file.
 
-These two personal assets were not present as separate usable files in the supplied archive; add your approved versions before publishing.
+The supplied archive does contain the portrait photo at `assets/e4990d23cb3b861f-img-u7534729772670664492-1.png` (it is JPEG data despite the `.png` extension). Extract it, rename it to `portrait.jpg`, and place it in `public/`. The archive does not contain a resume PDF; add your current `resume.pdf` separately.
 
 ## Contact form setup
 The API sends messages using Resend. Create an API key at https://resend.com, verify the sender domain or use a permitted test sender, then set:
